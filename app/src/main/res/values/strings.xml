@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name" translatable="false">RED RIDE</string>
+    <string name="controls_name">RED RIDE Controls</string>
+    <string name="widget_name">Open RED RIDE</string>
+    <string name="widget_description">Open the assistant or stop an active ride.</string>
+    <string name="access">During a ride, reads visible labels in the app you select and lets you approve each action. In API mode the task and labels go to the configured endpoint. Stop at any time from the floating panel.</string>
+    <string name="read_only">Answer from labels only · no actions</string>
+    <color name="red">#EF3540</color>
+    <style name="App" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0C0C10</item>
+        <item name="android:colorAccent">#FF575A</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
